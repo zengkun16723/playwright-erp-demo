@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+dist/
+build/
+*.spec.bak
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
